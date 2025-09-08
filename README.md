@@ -1,1 +1,20 @@
-# Masoom-jutt
+a = "Zubair"
+b ="i am be long to pakistan"
+print(a.upper())
+print(b.lower())
+print(a.rstrip())
+print(a.replace("Azam","jutt"))
+print(a.split())
+print(b.capitalize())
+print(a.count(""))
+# print(a.center())
+print(a.find("Azam"))
+print(a.index("Zubair"))
+print(a.isalnum())
+print(b.isalpha())
+print(a.isprintable())
+print(a.isspace())
+print(b.title())
+print(b.startswith("i"))
+print(b.endswith("pakistan"))
+print(b.swapcase())
